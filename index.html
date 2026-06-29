@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aadi Nayak | Portfolio</title>
+    <meta name="description"
+        content="Personal portfolio of Aadi Nayak, B.Tech student in Artificial Intelligence and Machine Learning.">
+    <meta name="author" content="Aadi Nayak">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Lucide Icons for clean UI components -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sticky Navigation -->
+    <header id="header">
+        <div class="nav-container container">
+            <a href="#" class="logo">Aadi<span>Nayak</span></a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#certifications" class="nav-link">Certificates</a></li>
+                    <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle (System matching theme override) -->
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+                    <i data-lucide="moon" class="theme-icon-dark"></i>
+                    <i data-lucide="sun" class="theme-icon-light"></i>
+                </button>
+
+                <!-- Mobile Menu Hamburger -->
+                <button id="mobile-toggle" class="mobile-toggle-btn" aria-label="Toggle Mobile Menu">
+                    <i data-lucide="menu" class="menu-icon-hamburger"></i>
+                    <i data-lucide="x" class="menu-icon-close"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-intro animate-reveal">Hello, my name is</div>
+                    <h1 class="hero-name animate-reveal delay-1">Aadi Nayak</h1>
+                    <h2 class="hero-title animate-reveal delay-2">
+                        I am a <span class="typing-text"></span><span class="cursor">&nbsp;</span>
+                    </h2>
+
+                    <!-- Prominent Resume Download Button -->
+                    <!-- Replacing resume.pdf in the root folder will automatically update the download link -->
+                    <div class="hero-cta animate-reveal delay-3">
+                        <a href="AadiRESUME.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i data-lucide="download"></i>
+                            <span>Download Resume</span>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+                    </div>
+                </div>
+
+                <div class="hero-photo animate-reveal-right">
+                    <!-- Circular Profile Image Container -->
+                    <div class="profile-image-container">
+                        <img src="images/AadiPhoto.jpeg" alt="Aadi Nayak" class="profile-img" id="profile-img" onerror="handleImageError()">
+                        <div id="profile-placeholder" class="profile-placeholder">
+                            <span>Add Your Photo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <p class="about-description">
+                        Hi, I'm Aadi Nayak, a 2nd-year B.Tech student in Artificial Intelligence and Machine Learning at
+                        Acropolis Institute of Technology and Research. I am currently learning Java, Data Structures &
+                        Algorithms, and Frontend Development. I'm passionate about building practical software projects
+                        and continuously improving my programming skills.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="education-grid">
+                    <!-- Education 1: B.Tech -->
+                    <div class="education-card">
+                        <div class="edu-header">
+                            <span class="edu-duration">Current</span>
+                            <span class="edu-grade">CGPA: 7.56</span>
+                        </div>
+                        <h3 class="edu-degree">B.Tech (Artificial Intelligence &amp; Machine Learning)</h3>
+                        <p class="edu-institution">Acropolis Institute of Technology and Research</p>
+                    </div>
+
+                    <!-- Education 2: Class XII -->
+                    <div class="education-card">
+                        <div class="edu-header">
+                            <span class="edu-duration">Class XII</span>
+                            <span class="edu-grade">Percentage: 83%</span>
+                        </div>
+                        <h3 class="edu-degree">Senior Secondary School</h3>
+                        <p class="edu-institution">Kendriya Vidyalaya Dhana</p>
+                    </div>
+
+                    <!-- Education 3: Class X -->
+                    <div class="education-card">
+                        <div class="edu-header">
+                            <span class="edu-duration">Class X</span>
+                            <span class="edu-grade">Percentage: 93.4%</span>
+                        </div>
+                        <h3 class="edu-degree">Secondary School</h3>
+                        <p class="edu-institution">Cambridge Convent High School, Rehli</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Skills</h2>
+                <div class="skills-wrapper">
+                    <!-- Do not add any other skills -->
+                    <div class="skill-tag"><i data-lucide="code"></i> Java</div>
+                    <div class="skill-tag"><i data-lucide="terminal"></i> Python</div>
+                    <div class="skill-tag"><i data-lucide="file-code"></i> HTML (Basic)</div>
+                    <div class="skill-tag"><i data-lucide="github"></i> GitHub</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="projects-wrapper">
+                    <!-- Create only one project card -->
+                    <div class="project-card">
+                        <div class="project-info">
+                            <div class="project-tag">Web Application</div>
+                            <h3 class="project-title">Bus Booking System</h3>
+                            <p class="project-description">
+                                A web-based bus booking system that allows users to search buses, book seats, manage
+                                reservations, and improve the ticket booking process.
+                            </p>
+                            <!-- Easily editable placeholder link -->
+                            <div class="project-actions">
+                                <a href="https://github.com/YOUR_USERNAME/bus-booking-system" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-github">
+                                    <i data-lucide="github"></i>
+                                    <span>View on GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Certifications</h2>
+                <div class="certifications-grid">
+                    <!-- Certificate 1 -->
+                    <div class="cert-card">
+                        <div class="cert-icon-container">
+                            <i data-lucide="award"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-title">Certificate Name</h3>
+                            <span class="cert-issuer">Organization</span>
+                            <span class="cert-date">Year</span>
+                            <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="btn btn-github cert-btn">
+                                <i data-lucide="external-link"></i>
+                                <span>View Certificate</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 2 -->
+                    <div class="cert-card">
+                        <div class="cert-icon-container">
+                            <i data-lucide="award"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-title">Certificate Name</h3>
+                            <span class="cert-issuer">Organization</span>
+                            <span class="cert-date">Year</span>
+                            <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="btn btn-github cert-btn">
+                                <i data-lucide="external-link"></i>
+                                <span>View Certificate</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements-section section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Achievements</h2>
+                <div class="achievements-grid">
+                    <!-- Achievement 1 -->
+                    <div class="achievement-card">
+                        <div class="ach-header">
+                            <i data-lucide="trophy"></i>
+                            <span class="ach-year">Year</span>
+                        </div>
+                        <h3 class="ach-title">Achievement Title</h3>
+                        <p class="ach-desc">Description</p>
+                    </div>
+
+                    <!-- Achievement 2 -->
+                    <div class="achievement-card">
+                        <div class="ach-header">
+                            <i data-lucide="trophy"></i>
+                            <span class="ach-year">Year</span>
+                        </div>
+                        <h3 class="ach-title">Achievement Title</h3>
+                        <p class="ach-desc">Description</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Contact</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <p class="contact-intro">Feel free to reach out to me for projects, internships, or academic
+                            collaboration.</p>
+
+                        <div class="contact-list">
+                            <div class="contact-item">
+                                <i data-lucide="map-pin"></i>
+                                <div class="contact-item-details">
+                                    <h4>Address</h4>
+                                    <p>Alok Nagar, Indore</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i data-lucide="phone"></i>
+                                <div class="contact-item-details">
+                                    <h4>Phone</h4>
+                                    <p>7389612246</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i data-lucide="mail"></i>
+                                <div class="contact-item-details">
+                                    <h4>Email</h4>
+                                    <p><a href="mailto:your.email@example.com">nayakaadi139@gmail.com</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-links-card">
+                        <h3>Profiles &amp; Repositories</h3>
+                        <div class="social-links-grid">
+                            <!-- GitHub Profile Link -->
+                            <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer"
+                                class="social-link-item">
+                                <i data-lucide="github"></i>
+                                <div>
+                                    <span>GitHub</span>
+                                    <p>github.com/YOUR_USERNAME</p>
+                                </div>
+                            </a>
+                            <!-- LinkedIn Profile Link -->
+                            <a href="https://linkedin.com/in/YOUR_USERNAME" target="_blank" rel="noopener noreferrer"
+                                class="social-link-item">
+                                <i data-lucide="linkedin"></i>
+                                <div>
+                                    <span>LinkedIn</span>
+                                    <p>linkedin.com/in/YOUR_USERNAME</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">Copyright &copy; 2026 Aadi Nayak</p>
+            <a href="#" class="scroll-top-link" aria-label="Scroll to Top">
+                <i data-lucide="arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="script.js"></script>
+    <script>
+        // Profile picture fallback handler (defines profile.jpg error state)
+        function handleImageError() {
+            const img = document.getElementById('profile-img');
+            const placeholder = document.getElementById('profile-placeholder');
+            if (img) img.style.display = 'none';
+            if (placeholder) placeholder.style.display = 'flex';
+        }
+    </script>
+</body>
+
+</html>
